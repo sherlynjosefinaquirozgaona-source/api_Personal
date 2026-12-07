@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "nombre": "Barbie Dreamhouse (Casa de los Sueños)",
+    "categoria": "Casas",
+    "precio": 3499,
+    "imagen": "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=400&q=80"
+  },
+  {
+    "id": 2,
+    "nombre": "Barbie Profesiones - Doctora",
+    "categoria": "Muñecas",
+    "precio": 450,
+    "imagen": "https://images.unsplash.com/photo-1558679908-541bcf1249ff?auto=format&fit=crop&w=400&q=80"
+  },
+  {
+    "id": 3,
+    "nombre": "Auto Descapotable Glam Rosa",
+    "categoria": "Vehículos",
+    "precio": 899,
+    "imagen": "https://images.unsplash.com/photo-1594787318286-3d835c1d207f?auto=format&fit=crop&w=400&q=80"
+  },
+  {
+    "id": 4,
+    "nombre": "Set Boutique de Moda y Accesorios",
+    "categoria": "Accesorios",
+    "precio": 620,
+    "imagen": "https://images.unsplash.com/photo-1515377905703-c4788e51af15?auto=format&fit=crop&w=400&q=80"
+  }
+]
